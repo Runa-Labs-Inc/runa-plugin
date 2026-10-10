@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Runa": {
+      "type": "http",
+      "url": "https://mcp.joinruna.com/mcp"
+    }
+  }
+}

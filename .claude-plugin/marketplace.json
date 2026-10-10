@@ -1,0 +1,15 @@
+{
+  "name": "runa",
+  "description": "The Runa plugin for Claude, from Runa Labs.",
+  "owner": {
+    "name": "Runa Labs Inc.",
+    "url": "https://www.joinruna.com"
+  },
+  "plugins": [
+    {
+      "name": "runa",
+      "source": "./",
+      "description": "Bring your Runa meetings into Claude: prepare for what's next, recap what was decided and who owes what, draft the follow-up, and find exactly what was said."
+    }
+  ]
+}

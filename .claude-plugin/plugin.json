@@ -1,0 +1,19 @@
+{
+  "name": "runa",
+  "displayName": "Runa",
+  "version": "1.0.0",
+  "description": "Bring your Runa meetings into Claude: prepare for what's next, recap what was decided and who owes what, draft the follow-up, and find exactly what was said.",
+  "author": {
+    "name": "Runa Labs Inc.",
+    "url": "https://www.joinruna.com"
+  },
+  "homepage": "https://www.joinruna.com",
+  "repository": "https://github.com/Runa-Labs-Inc/runa-plugin",
+  "license": "MIT",
+  "keywords": ["meetings", "transcripts", "meeting-prep", "action-items", "follow-up"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.joinruna.com/platform/integrations/claude-and-chatgpt",
+  "supportUrl": "https://docs.joinruna.com/platform/integrations/claude-and-chatgpt#get-help",
+  "privacyPolicyUrl": "https://docs.joinruna.com/legal/privacy",
+  "termsOfServiceUrl": "https://docs.joinruna.com/legal/terms"
+}
