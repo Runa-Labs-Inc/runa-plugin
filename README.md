@@ -37,6 +37,8 @@ The plugin follows your Claude account into Cowork and Claude Code. To add it to
 
 The plugin is read-only. Claude reads your Runa data through the Runa connector, signed in as you, and sees only what you can already open in Runa, within your organization's policy for AI assistants. It can't record or join meetings, send messages, or change anything in Runa or in your connected apps. Audio recordings and voice profiles are never shared. The plugin stores nothing and sends nothing anywhere else.
 
+**Recording and consent.** The plugin never records: it only reads meetings already in your Runa account. Recording happens in the Runa app on your own device, never as a bot in the call. Before you record, tell everyone in the meeting and get the consent the law requires where you and they are. Runa's [Terms](https://docs.joinruna.com/legal/terms#6-recording-voiceprints-and-consent) (section 6) require it.
+
 To disconnect, switch off Claude in Runa under Settings → Connectors → AI assistants, or remove the connector in Claude.
 
 [Privacy policy](https://docs.joinruna.com/legal/privacy) · [Terms](https://docs.joinruna.com/legal/terms) · Help: [admin@joinruna.com](mailto:admin@joinruna.com)
